@@ -1,21 +1,32 @@
 .card {
   padding: 1.5rem;
-  background: #ffffff;
-  border: 1px solid $bordure;
-  border-radius: $radius-carte;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-
-  &:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 24px rgba(21, 42, 31, 0.08);
-  }
+  border: 1px solid $border;
+  border-radius: $radius-card;
+  background: $surface;
+  box-shadow: 0 8px 24px rgba(21, 42, 31, 0.05);
+  transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-.card__title {
-  margin-bottom: 0.5rem;
-  font-size: 1.125rem;
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: $shadow;
 }
 
-.card__text {
-  font-size: 0.95rem;
+.card__icon {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: 1.25rem;
+  border-radius: 12px;
+  background: $bg;
+  color: $jade-dark;
+}
+
+.card h3 {
+  margin-bottom: 0.6rem;
+}
+
+.card p {
+  margin-bottom: 0;
 }

@@ -1,0 +1,13 @@
+{
+  "name": "verlys",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "compile:css": "node tools/compile-scss.mjs && node tools/compile-scss.mjs apps/assets/apps.scss dist/apps.css"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

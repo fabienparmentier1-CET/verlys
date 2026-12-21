@@ -3,32 +3,47 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  padding: 0.75rem 1.5rem;
+  min-height: 2.75rem;
+  padding: 0.7rem 1.15rem;
   border: 1px solid transparent;
-  border-radius: $radius-pastille;
-  font-weight: 600;
-  text-decoration: none;
+  border-radius: $radius-pill;
+  font-weight: 800;
+  line-height: 1;
   cursor: pointer;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
 }
 
 .button--primary {
-  background: $vert-lime;
-  color: $texte;
+  border-color: $fun-sky;
+  background: $gradient-brand;
+  color: $surface;
 }
 
 .button--primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(21, 42, 31, 0.12);
+  filter: brightness(0.96);
 }
 
 .button--ghost {
+  border-color: $border;
   background: transparent;
-  border-color: $bordure;
-  color: $texte;
+  color: $jade-dark;
 }
 
 .button--ghost:hover {
-  border-color: $vert-jade;
-  color: $vert-jade;
+  border-color: $jade;
+  background: $surface;
+}
+
+.button--small {
+  min-height: 2.4rem;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.85rem;
+}
+
+.button__arrow {
+  font-size: 1.1rem;
 }

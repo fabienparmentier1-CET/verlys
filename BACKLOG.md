@@ -1,25 +1,56 @@
-# BACKLOG — Verlys
+# Backlog Verlys
 
-Flux continu, pas de Scrum.
+Verlys fonctionne en flux continu, sans Scrum. Les priorités ci-dessous guident les prochaines étapes.
 
-## Urgent (avant tout engagement)
+## Première version — Superadministration et ERP
 
-- [ ] **Choisir la forge souveraine** — non décidé
-  - Recommandation : GitLab sur Stackhero (~49 €/mois, hébergé en France)
-  - Alternative : Forgejo auto-hébergé sur VPS Scaleway / OVHcloud
-- [ ] **Dépôt INPI** de la marque Verlys (classes 9 et 42)
-- [ ] **Réserver les domaines** `verlys.fr` et `verlys.com`
+- [x] Monorepo Node.js + SQLite avec deux applications cloisonnées.
+- [x] Connexion superadmin locale et sessions sécurisées.
+- [x] Gestion des entreprises clientes, logos, couleurs, SIRET et coordonnées.
+- [x] Création des administrateurs entreprises et de leurs utilisateurs.
+- [x] Isolation stricte des données par entreprise.
+- [x] Accès de superadmin à l’ERP d’une entreprise avec traçabilité.
+- [x] Clients, produits, stocks initiaux et tarifs.
+- [x] Devis, commandes, préparation, bons de livraison et factures.
+- [x] Décrément du stock à la validation de la livraison.
+- [x] TVA, numérotation automatique et export PDF des factures.
+- [x] Données fictives de démonstration à la création d’une entreprise.
 
-## Ensuite
+## Durcissement avant production
 
-- [ ] Page produit (fonctionnalités détaillées)
-- [ ] Page pricing
-- [ ] Mentions légales / confidentialité
-- [ ] Badge « Fabriqué en France » officiel (si labellisation visée)
+- [ ] Ajouter une protection CSRF complète et des tests automatisés de sécurité.
+- [ ] Prévoir les invitations par email et la réinitialisation des mots de passe.
+- [ ] Ajouter les sauvegardes automatiques de la base SQLite.
+- [ ] Construire l’application mobile dans `apps/mobile`.
+- [ ] Préparer les sous-domaines `app.verlys.fr` et `admin.verlys.fr`.
 
-## Veille (demandée le jour J)
+## URGENT — Choix de la forge souveraine
 
-- [ ] **Surveiller la sortie d'une app de bureau officielle Mistral Vibe** (équivalent Claude Code Desktop)
-  - État constaté à ce jour : **n'existe pas** (interfaces officielles = web, mobile iOS/Android, CLI, IDE ; seuls des clients communautaires non officiels type VibeZ)
-  - Fréquence souhaitée : check quotidien (soir) ; notifier par email si l'app sort ; email mensuel si toujours rien
-  - À mettre en place via workflow planifié Mistral + connecteur Gmail/Outlook, une fois la forge choisie et le workflow déployé
+Décision non prise. Comparer les options et choisir une forge compatible avec l’ambition de souveraineté française :
+
+- **Recommandation à évaluer : GitLab Stackhero**, environ **49 €/mois** ;
+- **Alternative : Forgejo auto-hébergé** sur un VPS Scaleway ou OVHcloud.
+
+Critères à valider : souveraineté, coût total, sauvegarde, sécurité, facilité d’administration et capacité à accompagner la croissance de Verlys.
+
+## URGENT — Marque et domaines
+
+- [ ] Déposer la marque **Verlys** à l’INPI, classes **9 et 42**.
+- [ ] Réserver le domaine **verlys.fr**.
+- [ ] Réserver le domaine **verlys.com**.
+
+Ces actions sont à faire avant tout engagement de la marque.
+
+## Ensuite — Contenu et pages
+
+- [ ] Créer les pages produits.
+- [ ] Créer la page pricing.
+- [ ] Rédiger et publier les mentions légales.
+- [ ] Compléter la landing page avec les contenus validés.
+
+## Principes de produit
+
+- Flux continu, pas de Scrum.
+- Suite souveraine française pour les TPE/PME.
+- Simplicité d’adoption et évolution avec l’équipe.
+- Design System V3 « vert fun » validé, à conserver.
