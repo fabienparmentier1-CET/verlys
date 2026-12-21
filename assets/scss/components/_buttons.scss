@@ -1,0 +1,49 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.7rem 1.15rem;
+  border: 1px solid transparent;
+  border-radius: $radius-pill;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button--primary {
+  border-color: $fun-sky;
+  background: $gradient-brand;
+  color: $surface;
+}
+
+.button--primary:hover {
+  filter: brightness(0.96);
+}
+
+.button--ghost {
+  border-color: $border;
+  background: transparent;
+  color: $jade-dark;
+}
+
+.button--ghost:hover {
+  border-color: $jade;
+  background: $surface;
+}
+
+.button--small {
+  min-height: 2.4rem;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.85rem;
+}
+
+.button__arrow {
+  font-size: 1.1rem;
+}

@@ -1,0 +1,4 @@
+@mixin focus-ring {
+  outline: 3px solid $jade;
+  outline-offset: 3px;
+}

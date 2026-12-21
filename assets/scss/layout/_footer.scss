@@ -1,0 +1,46 @@
+.site-footer {
+  padding-block: 2.5rem;
+  background: $text;
+  color: $bg;
+}
+
+.site-footer__inner {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.site-footer .brand__name {
+  color: $surface;
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.site-footer__links a {
+  color: $border;
+  font-size: 0.9rem;
+}
+
+.site-footer__links a:hover {
+  color: $surface;
+}
+
+.site-footer__note {
+  margin: 0;
+  color: $border;
+  font-size: 0.85rem;
+}
+
+@media (min-width: #{$bp-md}) {
+  .site-footer__inner {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+
+  .site-footer__note {
+    grid-column: 1 / -1;
+  }
+}
