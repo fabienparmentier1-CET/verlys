@@ -1,0 +1,281 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+body {
+  font-family: "Marianne", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #fbfdf8;
+  color: #152a1f;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+a {
+  color: #00a86b;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(0, 168, 107, 0.45);
+  outline-offset: 2px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: 2rem;
+  }
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 253, 248, 0.9);
+  border-bottom: 1px solid #dceee2;
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.75rem;
+}
+
+.footer {
+  margin-top: 4rem;
+  padding-block: 2rem;
+  border-top: 1px solid #dceee2;
+  font-size: 0.875rem;
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer__links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.footer__links a {
+  color: #152a1f;
+  text-decoration: none;
+}
+
+.footer__links a:hover {
+  color: #00a86b;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.nav a {
+  color: #152a1f;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: #00a86b;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #dceee2;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge--france {
+  background: #b4ec00;
+  border-color: #b4ec00;
+  color: #152a1f;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.button--primary {
+  background: #b4ec00;
+  color: #152a1f;
+}
+
+.button--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(21, 42, 31, 0.12);
+}
+
+.button--ghost {
+  background: transparent;
+  border-color: #dceee2;
+  color: #152a1f;
+}
+
+.button--ghost:hover {
+  border-color: #00a86b;
+  color: #00a86b;
+}
+
+.card {
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #dceee2;
+  border-radius: 16px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(21, 42, 31, 0.08);
+}
+
+.card__title {
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.card__text {
+  font-size: 0.95rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #152a1f;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand__name em {
+  color: #00a86b;
+  font-style: normal;
+}
+
+.hero {
+  padding-block: 4rem 3rem;
+  text-align: center;
+}
+
+.hero__badge {
+  margin-bottom: 1.25rem;
+}
+
+.hero__title {
+  max-width: 46rem;
+  margin-inline: auto;
+  margin-bottom: 1rem;
+  font-size: 2.75rem;
+}
+
+.hero__title em {
+  color: #00a86b;
+  font-style: normal;
+}
+
+.hero__lead {
+  max-width: 36rem;
+  margin-inline: auto;
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.features {
+  padding-block: 2rem;
+}
+
+.features__title {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.features__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .features__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cta {
+  padding-block: 3rem;
+  text-align: center;
+}
+
+.cta__title {
+  margin-bottom: 1.5rem;
+}

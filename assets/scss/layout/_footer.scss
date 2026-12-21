@@ -1,0 +1,28 @@
+.footer {
+  margin-top: 4rem;
+  padding-block: 2rem;
+  border-top: 1px solid $bordure;
+  font-size: 0.875rem;
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer__links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.footer__links a {
+  color: $texte;
+  text-decoration: none;
+}
+
+.footer__links a:hover {
+  color: $vert-jade;
+}

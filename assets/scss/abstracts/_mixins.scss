@@ -1,0 +1,4 @@
+@mixin focus-ring {
+  outline: 3px solid rgba(0, 168, 107, 0.45);
+  outline-offset: 2px;
+}

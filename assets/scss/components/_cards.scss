@@ -1,0 +1,21 @@
+.card {
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid $bordure;
+  border-radius: $radius-carte;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(21, 42, 31, 0.08);
+  }
+}
+
+.card__title {
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.card__text {
+  font-size: 0.95rem;
+}

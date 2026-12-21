@@ -1,0 +1,29 @@
+body {
+  font-family: $font;
+  background: $fond;
+  color: $texte;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+a {
+  color: $vert-jade;
+}
+
+:focus-visible {
+  @include focus-ring;
+}

@@ -1,0 +1,15 @@
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.nav a {
+  color: $texte;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: $vert-jade;
+}

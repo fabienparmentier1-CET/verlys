@@ -1,0 +1,77 @@
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: $texte;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand__name em {
+  color: $vert-jade;
+  font-style: normal;
+}
+
+.hero {
+  padding-block: 4rem 3rem;
+  text-align: center;
+}
+
+.hero__badge {
+  margin-bottom: 1.25rem;
+}
+
+.hero__title {
+  max-width: 46rem;
+  margin-inline: auto;
+  margin-bottom: 1rem;
+  font-size: 2.75rem;
+}
+
+.hero__title em {
+  color: $vert-jade;
+  font-style: normal;
+}
+
+.hero__lead {
+  max-width: 36rem;
+  margin-inline: auto;
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.features {
+  padding-block: 2rem;
+}
+
+.features__title {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.features__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+
+  & @media (min-width: $bp-md) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cta {
+  padding-block: 3rem;
+  text-align: center;
+}
+
+.cta__title {
+  margin-bottom: 1.5rem;
+}
